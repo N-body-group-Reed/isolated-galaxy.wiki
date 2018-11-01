@@ -268,6 +268,10 @@ Totals:     210.427955 0.000000 2.088583 0.551874 0.948674 0.135678 0.000000 0.2
 
 nano is out of memory![antpitta@comet-ln2 1-changa-lambb]$
 
+[antpitta@comet-ln2 1-changa-lambb]$ logout
+There are stopped jobs.
+[antpitta@comet-ln2 1-changa-lambb]$ 
+
 
 All of the stuff(?) referred to below is in the file **lambb.bench.000010.den**
 --------------------------------------------------------------------------
