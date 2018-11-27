@@ -289,6 +289,15 @@ sed -i 's/^/host /g' "${CHARMRUN_NODELIST}"
 
 "${CHARMRUN_BIN}" ++nodelist "${CHARMRUN_NODELIST}" ++p 96 "${CHANGA_BIN}" lambb.param
 
+***
+ChaNGa lesson **number 1** -- 2018-11-27
+-------------------------------------
+nGrowMass is a ChaNGa option that can be found on the ChaNGa wiki
+
+nGrowMass is specified as a floating 
+point number when it _**should**_ be an integer.  That may or may not be parsed
+correctly.
+
 
 
 
