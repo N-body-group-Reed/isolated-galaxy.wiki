@@ -292,11 +292,16 @@ sed -i 's/^/host /g' "${CHARMRUN_NODELIST}"
 ***
 ChaNGa lesson **number 1** -- 2018-11-27
 -------------------------------------
-nGrowMass is a ChaNGa option that can be found on the ChaNGa wiki
+nGrowMass  is a ChaNGa option that can be found on the ChaNGa wiki and it is in the very
+last part of the ChaNGA Options section.
 
 nGrowMass is specified as a floating 
 point number when it _**should**_ be an integer.  That may or may not be parsed
 correctly.
+
+It makes sense that nGrowMass needs to be an integer because
+
+" ... the number of particles which are growing."
 
 
 
