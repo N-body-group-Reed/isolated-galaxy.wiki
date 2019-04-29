@@ -5,7 +5,11 @@ and M. Mapelli's N-body lectures website[2].
 
 The importance of understanding code-units is great.  For example, if you 
 change the code units parameter "dKpcUnit" in a ChaNGa parameter file 
-there is the strong _possibility_ that you will not get any data.
+there is the strong _possibility_ that you will not get any data.  This possibility
+increases depending on how one is setting up their initial conditions.  If one uses
+J. Herpich's excellent pyICs website[3] then it is advisable to NOT change the dKpcUnit value, 
+because the Python code in pyICs assumes that one is using the default dKpcUnit in ChaNGa, and
+this value is 1.
 
 A synonym for code-unit is N-body unit?
 
@@ -56,20 +60,6 @@ SECOND EXAMPLE
 
 In Mapelli's equation, set G equal to its value in MKS units.  Set U_length = 1 Kpc in meters. Set U_time =  1 Gyr in seconds.  Now calculate the U_mass in Kg.  Next divide the U_mass by the solar mass in Kg, and see what one obtains, i.e. a large number of solar masses corresponding to the N-bodyShop wiki. 
 
-
-
-
-
-
-
-
-
-
-
-
- 
-
-
 REFERENCES
 
 [1] 
@@ -77,3 +67,6 @@ https://github.com/N-BodyShop/changa/wiki/Code-Units
 
 [2]
 http://web.pd.astro.it/mapelli/Nbody1.pdf -- pg. 32.
+
+[3]
+https://github.com/jakobherpich/pyICs/tree/master/pyICs
