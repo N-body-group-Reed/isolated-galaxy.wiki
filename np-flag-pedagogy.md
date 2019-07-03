@@ -2,7 +2,7 @@ The following is an extension of Tom Quinn's response to my issue with the gasol
 
 "Loosely speaking a process is a PART -- my font -- of a program that may be executed independently of the other parts ... -- there is a caveat that I am not including "
 
-Pitt-Francis does not define a _physical processor_, but makes too points about that phrase: (1) It is synonymous with _core_, (2) it's possible to run multiple processes on a single processor.
+Pitt-Francis does not define a _physical processor_, but makes two points about that phrase: (1) It is synonymous with _core_, (2) it's possible to run multiple processes on a single processor.
 
 Importantly, it is explained that processes can be assigned _ranks_, which plays a major role in MPI programming.
 
