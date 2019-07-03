@@ -1,10 +1,10 @@
 The following is an extension of Tom Quinn's response to my issue with the gasoline wiki on the -np flag. I am using the spectacularly written undergraduate text: J. Pitt-Francis and J. Whiteley, _Guide to Scientific Computing in C++_,(Springer, London, 2012), Ch. 11.  Chapter 11 of this text is titled _An Introduction to Parallel Programming Using MPI_. Here is the Pitt-Francis definition of a _process_
 
-"Loosely speaking a process is a PART -- my font -- of a program that may be executed independently of the other parts ... -- there is a caveat that I am not including "
+"Loosely speaking a process is a _part_ of a program that may be executed independently of the other parts ... "
 
-Pitt-Francis does not define a _physical processor_, but makes two points about that phrase: (1) It is synonymous with _core_, (2) it's possible to run multiple processes on a single processor.
+Pitt-Francis does not define a _physical processor_, but makes two points about that phrase: (1) It is synonymous with _core_, and (2) it's possible to run multiple processes on a single processor.
 
-Importantly, it is explained that processes can be assigned _ranks_, which plays a major role in MPI programming.
+Importantly, it is explained therein that processes can be assigned _ranks_, which plays a major role in MPI programming.
 
 In order to discuss _threads_ I need to cite another very important reference: T. Sterling et al., _High Performance Computing_, (Morgan-Kaufmann, Cambridge MA, 2018), Section 4, Ch. 11.
 
