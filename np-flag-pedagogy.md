@@ -4,7 +4,7 @@ The following is an extension of Tom Quinn's response to my issue with the gasol
 
 Pitt-Francis does not define a _physical processor_, but makes two points about that phrase: (1) It is synonymous with _core_, and (2) it's possible to run multiple processes on a single processor.
 
-Importantly, it is explained therein that processes can be assigned _ranks_, which plays a major role in MPI programming.
+Importantly, it is explained therein that processes can be assigned _ranks_, which play a major role in MPI programming.
 
 In order to discuss _threads_ I need to cite another very important reference: T. Sterling et al., _High Performance Computing_, (Morgan-Kaufmann, Cambridge MA, 2018), Section 4, Ch. 11.
 
