@@ -1,6 +1,6 @@
 The following is an extension of Tom Quinn's response to my issue with the gasoline wiki on the -np flag. I am using the spectacularly written undergraduate text: J. Pitt-Francis and J. Whiteley, _Guide to Scientific Computing in C++_,(Springer, London, 2012), Ch. 11.  Chapter 11 of this text is titled _An Introduction to Parallel Programming Using MPI_. Here is the Pitt-Francis definition of a _process_
 
-"Loosely speaking a process is a PART [[ my font ]]of a program that may be executed independently of the other parts ...[[ there is a caveat that I am not including ]]"
+"Loosely speaking a process is a PART -- my font -- of a program that may be executed independently of the other parts ... -- there is a caveat that I am not including "
 
 Pitt-Francis does not define a _physical processor_, but makes too points about that phrase: (1) It is synonymous with _core_, (2) it's possible to run multiple processes on a single processor.
 
